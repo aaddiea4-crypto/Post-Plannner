@@ -1,0 +1,6 @@
+{
+  "name": "GlossPlan",
+  "description": "Monthly social media content planner and calendar for nail artists and salons. Turn your services, seasonal themes, and posting cadence into ready-to-use hooks, captions, formats, and posting times.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
